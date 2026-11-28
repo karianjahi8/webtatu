@@ -1,0 +1,1 @@
+- Return a fixed, source-attributed answer for direct item 39 questions because the checklist leaves category applicability blank and generated replies must not infer it.
