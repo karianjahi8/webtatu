@@ -1,27 +1,27 @@
-import { Building, Shield, Globe, Users, Target, Eye, Heart, Landmark } from 'lucide-react';
+import { ShieldCheck, MapPin, Users, Landmark, Target, Eye, Heart } from 'lucide-react';
 import logo from '@/assets/logo.png';
 
 const AboutSection = () => {
   const pillars = [
     {
-      icon: Globe,
-      title: 'Pan-African Expertise',
-      description: 'Deep understanding of African markets, regulatory landscapes, and infrastructure realities across the continent.'
+      icon: MapPin,
+      title: 'Local Market Context',
+      description: 'We start with the actual activity, jurisdiction, and operating model—not a generic checklist.'
     },
     {
-      icon: Shield,
-      title: 'Compliance First',
-      description: 'Navigating local regulatory frameworks while aligning with international standards and best practices.'
+      icon: ShieldCheck,
+      title: 'Source-aware Guidance',
+      description: 'We make the basis of an obligation visible and flag where interpretation or regulator confirmation is needed.'
     },
     {
       icon: Users,
-      title: 'Capacity Building',
-      description: 'Investing in talent development, education, and skills transfer for sustainable ecosystem growth.'
+      title: 'Operational Capability',
+      description: 'We help teams turn requirements into owned actions, supporting internal understanding and follow-through.'
     },
     {
       icon: Landmark,
-      title: 'Institutional Bridge',
-      description: 'Connecting African institutions with global partners, vendors, and technology providers.'
+      title: 'Expert-led, Platform-neutral',
+      description: 'Independent support grounded in governance, risk awareness, and long-term institutional value.'
     }
   ];
 
@@ -29,17 +29,17 @@ const AboutSection = () => {
     {
       icon: Target,
       title: 'Our Mission',
-      description: 'To accelerate responsible blockchain adoption across Africa by providing strategic advisory, education, and implementation services that address local challenges while connecting institutions to global innovation.'
+      description: 'To help organizations navigate African regulatory requirements and build responsible, sustainable compliance operations for digital-asset and blockchain activity.'
     },
     {
       icon: Eye,
       title: 'Our Vision',
-      description: 'To be Africa\'s most trusted blockchain consultancy, driving digital transformation that empowers governments, enterprises, and communities to participate fully in the emerging digital economy.'
+      description: 'To be a trusted partner for clear, practical, and accountable compliance across Africa’s evolving digital economy.'
     },
     {
       icon: Heart,
       title: 'Our Values',
-      description: 'Pragmatism over hype. Local impact with global standards. Transparency in every engagement. Long-term capacity building over short-term gains. Community-driven innovation and inclusive growth.'
+      description: 'Accuracy over assumption. Transparency over ambiguity. Local context with global discipline. Capacity building over dependency. Long-term value over quick wins.'
     }
   ];
 
@@ -54,28 +54,23 @@ const AboutSection = () => {
             </div>
             
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl mb-6 leading-tight">
-              Your Trusted Partner for{' '}
-              <span className="text-gradient-gold">Blockchain Adoption in Africa</span>
+              Compliance that works in{' '}
+              <span className="text-gradient-gold">African operating contexts</span>
             </h2>
             
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              WEB TATU HUB is a specialized blockchain consultancy operating across African markets, 
-              serving governments, enterprises, startups, and institutions navigating the digital frontier.
+              WEB TATU HUB is an Africa-focused compliance-as-a-service partner for organizations building, entering, or operating in digital-asset and blockchain markets.
             </p>
             
             <p className="text-muted-foreground leading-relaxed mb-8">
-              We understand that blockchain adoption in Africa requires more than technology—it demands 
-              practical solutions that address infrastructure gaps, regulatory uncertainty, and capacity 
-              constraints. Our approach combines global expertise with deep local knowledge, helping 
-              organizations build sustainable digital transformation strategies that create real value 
-              for their stakeholders and communities.
+              We help teams clarify what applies to their activity, organize licensing evidence, strengthen operating controls, and keep compliance work visible. Guidance is source-attributed and advisor-reviewed; it does not replace legal advice or guarantee a regulatory outcome.
             </p>
 
             <div className="flex items-center gap-4 pt-4 border-t border-border">
               <img src={logo} alt="WEB TATU HUB Logo" className="w-14 h-14 rounded-lg object-contain" />
               <div>
                 <p className="font-semibold text-foreground">WEB TATU HUB</p>
-                <p className="text-sm text-muted-foreground">Blockchain Consultancy for Africa</p>
+                <p className="text-sm text-muted-foreground">Compliance Services for African Markets</p>
               </div>
             </div>
           </div>
@@ -104,7 +99,7 @@ const AboutSection = () => {
               Guided by <span className="text-gradient-gold">Purpose & Principles</span>
             </h3>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Our mission, vision, and values reflect our commitment to Africa's digital transformation journey.
+              Our mission, vision, and values put clarity, accountability, and practical implementation first.
             </p>
           </div>
 
