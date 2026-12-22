@@ -13,25 +13,25 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>WEB TATU HUB | Blockchain Consultancy for Africa</title>
+        <title>WEB TATU HUB | Compliance Services for African Markets</title>
         <meta 
           name="description" 
-          content="Trusted blockchain advisory for governments, enterprises, and startups across African markets. Expert consultancy in digital transformation, regulatory compliance, capacity building, and sustainable innovation." 
+          content="Africa-focused, advisor-led compliance support for digital-asset and fintech teams: regulatory mapping, licensing readiness, evidence planning, and ongoing compliance operations." 
         />
-        <meta name="keywords" content="blockchain Africa, blockchain consultancy, African blockchain, digital transformation Africa, fintech Africa, Web3 Africa, blockchain adoption, cross-border payments" />
+        <meta name="keywords" content="compliance as a service Africa, VASP licensing readiness, fintech compliance Africa, regulatory mapping, digital asset compliance, licensing support" />
         <link rel="canonical" href="https://webtatuhub.com" />
         
         {/* Open Graph */}
-        <meta property="og:title" content="WEB TATU HUB | Blockchain Consultancy for Africa" />
-        <meta property="og:description" content="Trusted blockchain advisory for governments, enterprises, and startups across African markets." />
+        <meta property="og:title" content="WEB TATU HUB | Compliance Services for African Markets" />
+        <meta property="og:description" content="Advisor-led regulatory mapping, licensing readiness, and ongoing compliance support for digital-asset and fintech teams across Africa." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://webtatuhub.com" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@WebTatuhub" />
-        <meta name="twitter:title" content="WEB TATU HUB | Blockchain Consultancy for Africa" />
-        <meta name="twitter:description" content="Trusted blockchain advisory for governments, enterprises, and startups across African markets." />
+        <meta name="twitter:title" content="WEB TATU HUB | Compliance Services for African Markets" />
+        <meta name="twitter:description" content="Advisor-led regulatory mapping, licensing readiness, and ongoing compliance support for digital-asset and fintech teams across Africa." />
       </Helmet>
 
       <div className="min-h-screen bg-background">

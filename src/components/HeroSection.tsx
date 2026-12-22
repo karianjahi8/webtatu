@@ -1,5 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight, ShieldCheck, Globe2, FileCheck2, ClipboardList, Landmark, MapPin } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import logo from '@/assets/logo.png';
 
 const HeroSection = () => {
@@ -73,6 +74,9 @@ const HeroSection = () => {
             <span className="inline-flex items-center gap-2"><ShieldCheck className="w-4 h-4 text-primary" /> Human-reviewed guidance</span>
             <span className="inline-flex items-center gap-2"><Landmark className="w-4 h-4 text-primary" /> No approval guarantees</span>
           </div>
+          <Link to="/compliance" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-foreground transition-smooth">
+            Find your Kenya regulator <ArrowRight className="w-4 h-4" />
+          </Link>
           </div>
 
           <div className="relative max-w-xl mx-auto w-full animate-fade-in animation-delay-200">
@@ -109,6 +113,7 @@ const HeroSection = () => {
               </p>
             </div>
           </div>
+        </div>
       </div>
 
       {/* Scroll indicator */}

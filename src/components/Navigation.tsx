@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Menu, X } from 'lucide-react';
 import logo from '@/assets/logo.png';
@@ -18,6 +19,7 @@ const Navigation = () => {
   const navLinks = [
     { href: '/#about', label: 'About' },
     { href: '/#services', label: 'Services' },
+    { href: '/compliance', label: 'Compliance' },
     { href: '/advisory', label: 'TATU' },
     { href: '/global-entry', label: 'ZARA' },
     { href: '/#contact', label: 'Contact' },
@@ -44,13 +46,15 @@ const Navigation = () => {
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="text-muted-foreground hover:text-foreground transition-smooth underline-animation font-medium text-sm uppercase tracking-wider"
-              >
-                {link.label}
-              </a>
+              link.href === '/compliance' ? (
+                <Link key={link.href} to={link.href} className="text-muted-foreground hover:text-foreground transition-smooth underline-animation font-medium text-sm uppercase tracking-wider">
+                  {link.label}
+                </Link>
+              ) : (
+                <a key={link.href} href={link.href} className="text-muted-foreground hover:text-foreground transition-smooth underline-animation font-medium text-sm uppercase tracking-wider">
+                  {link.label}
+                </a>
+              )
             ))}
             <Button variant="heroOutline" size="sm" asChild>
               <a href="#contact">Book Consultation</a>
@@ -72,14 +76,15 @@ const Navigation = () => {
           <div className="md:hidden absolute top-20 left-0 right-0 bg-background/98 backdrop-blur-md border-b border-border animate-fade-in">
             <div className="flex flex-col p-6 gap-4">
               {navLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className="text-foreground hover:text-primary transition-smooth font-medium text-lg py-2"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  {link.label}
-                </a>
+                link.href === '/compliance' ? (
+                  <Link key={link.href} to={link.href} className="text-foreground hover:text-primary transition-smooth font-medium text-lg py-2" onClick={() => setIsMobileMenuOpen(false)}>
+                    {link.label}
+                  </Link>
+                ) : (
+                  <a key={link.href} href={link.href} className="text-foreground hover:text-primary transition-smooth font-medium text-lg py-2" onClick={() => setIsMobileMenuOpen(false)}>
+                    {link.label}
+                  </a>
+                )
               ))}
               <Button variant="hero" className="mt-4" asChild>
                 <a href="#contact">Book Consultation</a>

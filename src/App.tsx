@@ -7,6 +7,7 @@ import { HelmetProvider } from "react-helmet-async";
 import Index from "./pages/Index";
 import Advisory from "./pages/Advisory";
 import GlobalEntry from "./pages/GlobalEntry";
+import Compliance from "./pages/Compliance";
 import NotFound from "./pages/NotFound";
 import AgentLauncher from "./components/agents/AgentLauncher";
 
@@ -23,6 +24,7 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/advisory" element={<Advisory />} />
             <Route path="/global-entry" element={<GlobalEntry />} />
+            <Route path="/compliance" element={<Compliance />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

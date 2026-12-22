@@ -1,4 +1,5 @@
 import { Twitter, Mail } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import logo from '@/assets/logo.png';
 
 const Footer = () => {
@@ -6,10 +7,10 @@ const Footer = () => {
 
   const links = {
     services: [
-      { label: 'Strategic Advisory', href: '#services' },
-      { label: 'Education & Training', href: '#services' },
-      { label: 'Implementation Support', href: '#services' },
-      { label: 'Web3 Gaming & Esports', href: '#services' },
+      { label: 'Regulatory Mapping', href: '#services' },
+      { label: 'Licensing Readiness', href: '#services' },
+      { label: 'Compliance Operations', href: '#services' },
+      { label: 'Kenya Licence Finder', href: '/compliance' },
     ],
     company: [
       { label: 'About Us', href: '#about' },
@@ -31,7 +32,7 @@ const Footer = () => {
               </span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-              Strategic blockchain consultancy for governments, enterprises, and startups across African markets.
+              Africa-focused compliance support for digital-asset and fintech teams.
             </p>
             <div className="flex items-center gap-4">
               <a 
@@ -59,12 +60,11 @@ const Footer = () => {
             <ul className="space-y-3">
               {links.services.map((link, index) => (
                 <li key={index}>
-                  <a 
-                    href={link.href}
-                    className="text-sm text-muted-foreground hover:text-foreground transition-smooth"
-                  >
-                    {link.label}
-                  </a>
+                  link.href === '/compliance' ? (
+                    <Link to={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-smooth">{link.label}</Link>
+                  ) : (
+                    <a href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-smooth">{link.label}</a>
+                  )
                 </li>
               ))}
             </ul>

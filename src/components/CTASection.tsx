@@ -1,5 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Mail, Calendar, Building2, Rocket, Landmark } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const CTASection = () => {
   return (
@@ -26,18 +27,16 @@ const CTASection = () => {
             
             <div className="text-center relative z-10">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/5 mb-6">
-                <span className="text-sm text-primary font-medium uppercase tracking-wider">Start Your Journey</span>
+                <span className="text-sm text-primary font-medium uppercase tracking-wider">Compliance Readiness</span>
               </div>
               
               <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl mb-6 leading-tight">
-                Ready to Navigate{' '}
-                <span className="text-gradient-gold">Blockchain Adoption?</span>
+                Make compliance work{' '}
+                <span className="text-gradient-gold">for your operating model.</span>
               </h2>
               
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
-                Whether you're a government exploring digital transformation, an enterprise seeking 
-                competitive advantage, or a startup building on blockchain—we're here to guide 
-                your journey across African markets.
+                Discuss licensing readiness, evidence gaps, or ongoing controls with our team. We scope support around your activities and the markets you serve.
               </p>
               
               {/* CTA Buttons */}
@@ -45,15 +44,15 @@ const CTASection = () => {
                 <Button variant="cta" asChild>
                   <a href="mailto:webtatuhub@gmail.com" className="flex items-center gap-2">
                     <Calendar className="w-5 h-5" />
-                    Book a Consultation
+                    Book a Readiness Assessment
                     <ArrowRight className="w-5 h-5" />
                   </a>
                 </Button>
                 <Button variant="heroOutline" size="lg" asChild>
-                  <a href="mailto:webtatuhub@gmail.com" className="flex items-center gap-2">
+                  <Link to="/compliance" className="flex items-center gap-2">
                     <Mail className="w-5 h-5" />
-                    Request Assessment
-                  </a>
+                    Use the Kenya Licence Finder
+                  </Link>
                 </Button>
               </div>
 
@@ -68,18 +67,18 @@ const CTASection = () => {
           <div className="grid md:grid-cols-3 gap-6 mt-12">
             <div className="text-center p-6 rounded-xl bg-secondary/30 border border-border">
               <Landmark className="w-8 h-8 text-primary mx-auto mb-3" />
-              <h4 className="font-serif text-lg text-foreground mb-2">Governments</h4>
-              <p className="text-sm text-muted-foreground">Digital public infrastructure, identity, and transparent governance</p>
+              <h4 className="font-serif text-lg text-foreground mb-2">Digital-asset businesses</h4>
+              <p className="text-sm text-muted-foreground">Licensing readiness and compliance operations scoped to your activities</p>
             </div>
             <div className="text-center p-6 rounded-xl bg-secondary/30 border border-border">
               <Building2 className="w-8 h-8 text-primary mx-auto mb-3" />
-              <h4 className="font-serif text-lg text-foreground mb-2">Enterprises</h4>
-              <p className="text-sm text-muted-foreground">Supply chain, trade finance, and operational efficiency</p>
+              <h4 className="font-serif text-lg text-foreground mb-2">Fintech &amp; payments</h4>
+              <p className="text-sm text-muted-foreground">Regulatory mapping, evidence preparation, and operating controls</p>
             </div>
             <div className="text-center p-6 rounded-xl bg-secondary/30 border border-border">
               <Rocket className="w-8 h-8 text-primary mx-auto mb-3" />
-              <h4 className="font-serif text-lg text-foreground mb-2">Startups</h4>
-              <p className="text-sm text-muted-foreground">Web3 innovation, ecosystem support, and partnership development</p>
+              <h4 className="font-serif text-lg text-foreground mb-2">Global entrants</h4>
+              <p className="text-sm text-muted-foreground">Market-specific planning and local compliance coordination</p>
             </div>
           </div>
         </div>
